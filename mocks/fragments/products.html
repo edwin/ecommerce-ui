@@ -1,0 +1,24 @@
+<article class="product-card">
+    <img src="/img/smartphone.png" alt="Smartphone">
+    <h3>Smartphone X</h3>
+    <p class="price">$799.00 <span class="badge badge-stock">In Stock</span></p>
+    <button hx-post="/fragments/cart" hx-vals='{"id": "101"}' class="btn">Add to Cart</button>
+</article>
+<article class="product-card">
+    <img src="/img/laptop.png" alt="Laptop">
+    <h3>Pro Laptop 16</h3>
+    <p class="price">$1,499.00 <span class="badge badge-sale">Sale</span></p>
+    <button hx-post="/fragments/cart" hx-vals='{"id": "102"}' class="btn">Add to Cart</button>
+</article>
+<article class="product-card">
+    <img src="/img/headphone.png" alt="Headphones">
+    <h3>Noise Cancelling Headphones</h3>
+    <p class="price">$299.00 <span class="badge badge-stock">In Stock</span></p>
+    <button hx-post="/fragments/cart" hx-vals='{"id": "103"}' class="btn">Add to Cart</button>
+</article>
+<article class="product-card" hx-get="/fragments/products?page=2" hx-trigger="revealed" hx-swap="afterend">
+    <img src="/img/watch.png" alt="Watch">
+    <h3>Smart Watch Series 7</h3>
+    <p class="price">$399.00 <span class="badge badge-low">Low Stock</span></p>
+    <button hx-post="/fragments/cart" hx-vals='{"id": "104"}' class="btn">Add to Cart</button>
+</article>

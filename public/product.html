@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - HTMX Shop</title>
+    <!--#include virtual="/partials/head.html" -->
+    <script src="/vendor/htmx.min.js"></script>
+</head>
+<body>
+    <!--#include virtual="/partials/header.html" -->
+
+    <main class="main-content">
+        <aside class="sidebar" hx-get="/fragments/menu" hx-trigger="load">
+            <div class="htmx-indicator">Loading menu...</div>
+        </aside>
+
+        <section class="content-area" id="product-detail" hx-get="/fragments/product?id=<!--#echo var='arg_id' -->" hx-trigger="load">
+            <div class="htmx-indicator">Loading product details...</div>
+        </section>
+    </main>
+
+    <!--#include virtual="/partials/footer.html" -->
+</body>
+</html>

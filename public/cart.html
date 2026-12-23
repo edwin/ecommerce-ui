@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - HTMX Shop</title>
+    <!--#include virtual="/partials/head.html" -->
+    <script src="/vendor/htmx.min.js"></script>
+</head>
+<body>
+    <!--#include virtual="/partials/header.html" -->
+
+    <main class="main-content">
+        <section class="content-area" id="cart-content" hx-get="/fragments/cart" hx-trigger="load">
+            <div class="htmx-indicator">Loading cart...</div>
+        </section>
+    </main>
+
+    <!--#include virtual="/partials/footer.html" -->
+</body>
+</html>
